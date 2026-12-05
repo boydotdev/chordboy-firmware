@@ -1,28 +1,80 @@
+<div align="center">
+
 # ChordBoy Firmware for the FM-1
+
+**A pocket chord instrument for the M-VAVE FM-1.**<br>
+Twenty-seven chord memories under your fingers, on a 240×240 pixel-art display.
+
+[![License: GPL-3.0-only](https://img.shields.io/badge/license-GPL--3.0--only-blue.svg)](LICENSE)
+[![Platform: M-VAVE FM-1](https://img.shields.io/badge/platform-M--VAVE%20FM--1-111827.svg)](docs/INSTALL.md)
+[![Built on Felucca 1.6.1](https://img.shields.io/badge/built%20on-Felucca%201.6.1-0e7490.svg)](https://github.com/hugelton/Felucca/tree/a53ecf4)
+[![Version 0.5](https://img.shields.io/badge/version-0.5-80b7ff.svg)](docs/releases/0.5.md)
+[![Display 240×240](https://img.shields.io/badge/display-240%C3%97240-aaf0d0.svg)](design/chordboy/)
+
+[Player's manual](docs/MANUAL.md) · [Illustrated guide](docs/guide/index.html) · [Install](docs/INSTALL.md) · [Build](BUILDING.md) · [Release record](docs/releases/0.5.md) · [Credits](CREDITS.md)
+
+<img src="docs/screenshots/field-guide-hero.png" alt="ChordBoy 0.5 field guide: 'Make a key your chord', beside the actual Cmaj9 performance screen" width="900">
+
+</div>
+
+## What it is
 
 A pocket chord instrument firmware for the M-VAVE FM-1: 27 independent chord memories, eight voicings, arpeggiator, strum and manual strings, ten jazz banks, sixteen user banks, editable patch FX, and 32 user sounds on a 240×240 pixel-art display. Supports USB MIDI out, USB/TRS MIDI in, and USB master audio recording.
 
-Built independently on [Felucca 1.6.1](https://github.com/hugelton/Felucca/tree/a53ecf4) by Leo Kuroshita / Hügelton Instruments, using the [Felucca-Engines](https://github.com/hugelton/Felucca-Engines) MIT submodule (`firmware/engines`).
+> [!NOTE]
+> Built independently on [Felucca 1.6.1](https://github.com/hugelton/Felucca/tree/a53ecf4) by **Leo Kuroshita / Hügelton Instruments**, using the [Felucca-Engines](https://github.com/hugelton/Felucca-Engines) MIT submodule (`firmware/engines`). ChordBoy is independent of M-VAVE and Hügelton Instruments.
 
 Start with the [player's manual](docs/MANUAL.md) or the [illustrated guide](docs/guide/index.html) (offline bundle in `docs/guide/dist/chordboy-guide.html`). See the [release record](docs/releases/0.5.md) for package hashes, measured budgets, and checks.
 
-## Submodules
+## Features
 
-Initialize the `Felucca-Engines` submodule before building or running host tests:
+| | |
+|---|---|
+| **27 chord memories** | Each piano key, F3–G5, remembers its own chord recipe; several held keys keep independent chords. |
+| **Colour, then shape** | FX / SEL / ENV / LFO toggle minor, b7, maj7 and 9 — 16 chord qualities. K1–K4 set octave, spread, inversion and one of eight voicings (Close to Upper Struct). |
+| **Movement** | Arpeggiator (rate, pattern, gate, range), one-shot strum (speed, direction, humanize, let ring), manual strings plucked with SELECT, and LATCH. |
+| **Banks** | Ten factory jazz banks (Autumn Leaves, Blue in Green, So What, Giant Steps…) plus sixteen user banks, with one-step undo. |
+| **Sequencer** | 1–64 steps of keys, rests and ties at 1/4, 1/8 or 1/16; step-edit or live recording; follows internal, USB or TRS MIDI clock. Each bank keeps its own sequence. |
+| **Sound** | Felucca's engines (ANALOG, PHASE, LOFI, SAMPLE, VOICE, TRIO, WHEEL, GRAIN, PHYS, FM6), envelope editor, insert + send FX, global chorus/delay/reverb, and 32 user sounds. |
+| **MIDI & audio** | USB MIDI out (On / PATCHBOY voice-per-channel / MATRIX routing to 8 destinations), USB/TRS MIDI in, and USB master audio recording. |
+| **Saves & backups** | Keys autosave after quiet; sessions and user patches on deliberate SAVE; full JSON backup/restore through `tools/fm1_install.py`. |
 
-```sh
-git submodule update --init
-```
+## On-device screens
 
-## Build
+Actual firmware screen captures from [`design/chordboy/`](design/chordboy/), produced by the composed firmware and simulated LCD, shown at 2× with nearest-neighbour scaling. The full review sheet is [`design/chordboy/sheet.png`](design/chordboy/sheet.png).
 
-Device compilation requires the Linux x86_64 JieLi `pi32v2` toolchain, the official AC79 SDK inputs, and Docker image `fm1-build` (see [BUILDING.md](BUILDING.md) for prerequisites):
+<p align="center">
+  <img src="docs/screenshots/on-device-screens.png" alt="Twelve actual ChordBoy 240×240 screens: boot splash, Cmaj9, F#m7b5, A9sus4, arpeggiator and strum parameters, factory banks, sequencer, patch browser, envelope editor, FX sends and MIDI routing" width="900">
+</p>
 
-```sh
-CHORDBOY_BUILD_HOST=user@build-host ./tools/remote_build.sh
-```
+## The illustrated field guide
 
-`remote_build.sh` copies the repository to an isolated cache on `CHORDBOY_BUILD_HOST`, runs `build.sh` inside the `fm1-build` container, and downloads `build/` (`chordboy.fwsc`, `chordboy.bin`, `chordboy.elf`, `loader/ota.bin`, and `remote-build.log`). Overrides: `CHORDBOY_BUILD_HOST`, `CHORDBOY_BUILD_DIR`, `CHORDBOY_REMOTE_TOOLCHAIN`, `CHORDBOY_REMOTE_SDK`, `CHORDBOY_BUILD_IMAGE`.
+The offline [field guide](docs/guide/index.html) walks from the first key to banks, sound and a printable reminder. Its chord diagrams are generated by linking the firmware's 0.5 chord core, not approximated in JavaScript.
+
+<table>
+  <tr>
+    <td width="50%"><img src="docs/screenshots/field-guide-chord-notebook.png" alt="Field guide chapter 02, Colour then shape: the four shape knobs and the chord notebook showing Cmaj9 Close as C4 E4 G4 B4 D5"></td>
+    <td width="50%"><img src="docs/screenshots/field-guide-arp-and-strum.png" alt="Field guide chapter 03, Give it movement: arpeggiator and strum parameter screens"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub><b>Colour, then shape</b> — knobs K1–K4 and the chord notebook</sub></td>
+    <td align="center"><sub><b>Give it movement</b> — hold OCT+ for arp, OCT− for strum</sub></td>
+  </tr>
+  <tr>
+    <td colspan="2"><img src="docs/screenshots/field-guide-one-page-reminder.png" alt="Field guide chapter 06: the one-page reminder of every control and key combo"></td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center"><sub><b>The one-page reminder</b> — prints on its own as a single landscape page</sub></td>
+  </tr>
+</table>
+
+### Control-plan deskmat
+
+A 900 × 400 mm architectural line drawing of the FM-1 panel with every control and key combo, laid out on a drafting grid. Print masters (light and dark PDF) and the generator live in [`docs/deskmat/`](docs/deskmat/).
+
+<p align="center">
+  <img src="docs/screenshots/control-plan-deskmat.png" alt="ChordBoy / FM-1 control-plan deskmat, dark edition" width="900">
+</p>
 
 ## Install
 
@@ -32,7 +84,31 @@ Follow [docs/INSTALL.md](docs/INSTALL.md). After backing up your device and veri
 python3 tools/fm1_install.py /path/to/chordboy.fwsc
 ```
 
-## Test and Simulate
+The installer uses Felucca's two-stage updater (stage the loader, then write and verify the app interval), reports identity `FM-1_938`, and adds `--backup FILE` / `--restore FILE --yes` for ChordBoy sessions. No official M-VAVE firmware is bundled. There is no ChordBoy web installer.
+
+## Build
+
+### Submodules
+
+Initialize the `Felucca-Engines` submodule before building or running host tests:
+
+```sh
+git submodule update --init
+```
+
+### Device build
+
+Device compilation requires the Linux x86_64 JieLi `pi32v2` toolchain, the official AC79 SDK inputs, and Docker image `fm1-build` (see [BUILDING.md](BUILDING.md) for prerequisites):
+
+```sh
+CHORDBOY_BUILD_HOST=user@build-host ./tools/remote_build.sh
+```
+
+`remote_build.sh` copies the repository to an isolated cache on `CHORDBOY_BUILD_HOST`, runs `build.sh` inside the `fm1-build` container, and downloads `build/` (`chordboy.fwsc`, `chordboy.bin`, `chordboy.elf`, `loader/ota.bin`, and `remote-build.log`). Overrides: `CHORDBOY_BUILD_HOST`, `CHORDBOY_BUILD_DIR`, `CHORDBOY_REMOTE_TOOLCHAIN`, `CHORDBOY_REMOTE_SDK`, `CHORDBOY_BUILD_IMAGE`.
+
+[BUILDING.md](BUILDING.md) also covers the full host suite and clean source-archive reproduction.
+
+### Test and simulate
 
 ```sh
 AC79_SDK="$HOME/.cache/chordboy-firmware-sdk" ./tools/host_tests.sh
@@ -48,8 +124,43 @@ Open `http://localhost:8790/` to run the WebAssembly emulator. Emscripten, Node.
 
 ## Documentation
 
-[Architecture](docs/ARCHITECTURE.md) · [Controls](docs/CONTROLS.md) · [Banks and note tables](docs/BANKS.md) · [Sound/FX](docs/SOUND.md) · [Provenance](docs/PROVENANCE.md) · [Budgets](docs/BUDGETS.md)
+| Document | What's inside |
+|---|---|
+| [Player's manual](docs/MANUAL.md) | Every control, chord colours and shapes, ARP/STRUM, sequencer, sounds and FX, options, saves and rescue gestures |
+| [Illustrated guide](docs/guide/index.html) | The field guide above ([build notes](docs/guide/README.md)) |
+| [Install](docs/INSTALL.md) | Installation runbook and Felucca's two-stage updater |
+| [Build](BUILDING.md) | Toolchain, SDK inputs, host suite, reproducible source archive |
+| [Architecture](docs/ARCHITECTURE.md) | Scope and how ChordBoy composes the Felucca platform |
+| [Chord core](docs/CHORD-CORE.md) | The portable chord core |
+| [Controls](docs/CONTROLS.md) | Shell controls, input timing and platform safety |
+| [Banks and note tables](docs/BANKS.md) | Preset banks |
+| [Sound/FX](docs/SOUND.md) | Sound FX and user patches |
+| [Performance](docs/PERFORMANCE.md) | Performance integration |
+| [Persistence](docs/PERSISTENCE.md) | Persistence and USB backups |
+| [Identity](docs/IDENTITY.md) | ChordBoy 0.5 identity |
+| [Budgets](docs/BUDGETS.md) | Measured release budgets |
+| [Provenance](docs/PROVENANCE.md) | Ownership and exact platform changes |
+| [Release record](docs/releases/0.5.md) | Package hashes, measured budgets and checks |
+| [Device log](docs/DEVICE-LOG.md) | FM-1 device history |
+| [Deskmat](docs/deskmat/README.md) | Control-plan deskmat generator |
+| [Felucca README](docs/FELUCCA-README.md) | The upstream platform's README, retained |
 
 ## License & Attribution
 
 GPL-3.0-only as a whole — see [LICENSE](LICENSE), [LICENSING.md](LICENSING.md), [CREDITS.md](CREDITS.md), and [LICENSES/](LICENSES/). Built on [Felucca](https://github.com/hugelton/Felucca) (GPL-3.0) and [Felucca-Engines](https://github.com/hugelton/Felucca-Engines) (MIT). ChordBoy is independent of M-VAVE and Hügelton Instruments.
+
+**[Leo Kuroshita / Hügelton Instruments](https://hugelton.com)** ([kurogedelic](https://github.com/kurogedelic)) created [Felucca](https://github.com/hugelton/Felucca), ChordBoy's 1.6.1 platform: hardware, audio, voices, effects, storage, USB/MIDI, loader and tools. Other work that remains in the image or package includes:
+
+- **Electrosmith and Emilie Gillet** — [DaisySP](https://github.com/electro-smith/DaisySP) physical models (MIT); **Emilie Gillet** — [Rings](https://github.com/pichenettes/eurorack) sympathetic strings (MIT)
+- **Google Inc. and Pascal Gauthier** — msfa from [Dexed](https://github.com/asb2m10/dexed), FM6 synthesis (Apache-2.0)
+- **Versilian Studios** — [VSCO-2 CE](https://github.com/sgossner/VSCO-2-CE) and [VCSL](https://github.com/sgossner/VCSL) samples (CC0)
+- **The Inter Project Authors** — [Inter Tight](https://github.com/rsms/inter-tight) for platform safety screens (SIL OFL 1.1)
+- **charlesvestal / [X0X](https://github.com/charlesvestal/fm1-x0x)**, **keremimo / [Melodee](https://github.com/keremimo/melodee)**, **zednaked / [Jangada](https://github.com/zednaked/jangada)** — second-core support and findings (GPL-3.0)
+- **JieLi Technology** — AC79 SDK package inputs (Apache-2.0)
+- **Tony Gies / [klattsch](https://github.com/tgies/klattsch)** — VOICE design reference (MIT; no code copied)
+
+The full list, Felucca contributor credits and per-component licences are in [CREDITS.md](CREDITS.md) and [LICENSING.md](LICENSING.md). Original per-file notices remain unchanged. On the device: **GLO tap → Options → About**.
+
+## Sibling firmware
+
+[**Kidboy**](https://github.com/boydotdev/kidboy-firmware) is a toddler-friendly musical toy forked from this codebase for the same FM-1. Both use the Felucca update loader, so you can switch between them; Kidboy leaves ChordBoy's saved keys untouched.
