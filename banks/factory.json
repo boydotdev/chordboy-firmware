@@ -1,0 +1,2973 @@
+[
+  {
+    "name": "AUTUMN LEAVES",
+    "key": "G minor",
+    "changes": [
+      7,
+      0,
+      5,
+      10,
+      4,
+      9,
+      2,
+      14,
+      7,
+      0,
+      5,
+      10,
+      4,
+      9,
+      14,
+      2
+    ],
+    "pads": [
+      {
+        "pad": 0,
+        "root": "F",
+        "quality": "7",
+        "octave": 0,
+        "spread": 1,
+        "inversion": 1,
+        "voicing": "Rootless B",
+        "role": "changes"
+      },
+      {
+        "pad": 1,
+        "root": "Gb",
+        "quality": "dim7",
+        "octave": 0,
+        "spread": 1,
+        "inversion": 3,
+        "voicing": "Drop 2",
+        "role": "extra"
+      },
+      {
+        "pad": 2,
+        "root": "G",
+        "quality": "m7",
+        "octave": 0,
+        "spread": 1,
+        "inversion": 1,
+        "voicing": "Drop 2",
+        "role": "changes"
+      },
+      {
+        "pad": 3,
+        "root": "Ab",
+        "quality": "maj7",
+        "octave": 1,
+        "spread": 0,
+        "inversion": 0,
+        "voicing": "Drop 3",
+        "role": "extra"
+      },
+      {
+        "pad": 4,
+        "root": "A",
+        "quality": "m7b5",
+        "octave": 1,
+        "spread": 0,
+        "inversion": 0,
+        "voicing": "Drop 3",
+        "role": "changes"
+      },
+      {
+        "pad": 5,
+        "root": "Bb",
+        "quality": "maj7",
+        "octave": 0,
+        "spread": 0,
+        "inversion": 3,
+        "voicing": "Drop 3",
+        "role": "changes"
+      },
+      {
+        "pad": 6,
+        "root": "B",
+        "quality": "m7b5",
+        "octave": 0,
+        "spread": 0,
+        "inversion": 1,
+        "voicing": "Rootless A",
+        "role": "extra"
+      },
+      {
+        "pad": 7,
+        "root": "C",
+        "quality": "m7",
+        "octave": 0,
+        "spread": 1,
+        "inversion": 0,
+        "voicing": "Rootless B",
+        "role": "changes"
+      },
+      {
+        "pad": 8,
+        "root": "Db",
+        "quality": "7",
+        "octave": -1,
+        "spread": 1,
+        "inversion": 3,
+        "voicing": "Rootless B",
+        "role": "extra"
+      },
+      {
+        "pad": 9,
+        "root": "D",
+        "quality": "7",
+        "octave": -1,
+        "spread": 1,
+        "inversion": 3,
+        "voicing": "Rootless B",
+        "role": "changes"
+      },
+      {
+        "pad": 10,
+        "root": "Eb",
+        "quality": "maj7",
+        "octave": -1,
+        "spread": 1,
+        "inversion": 3,
+        "voicing": "Close",
+        "role": "changes"
+      },
+      {
+        "pad": 11,
+        "root": "E",
+        "quality": "m7b5",
+        "octave": 0,
+        "spread": 0,
+        "inversion": 0,
+        "voicing": "Shell",
+        "role": "extra"
+      },
+      {
+        "pad": 12,
+        "root": "F",
+        "quality": "7",
+        "octave": -2,
+        "spread": 1,
+        "inversion": 1,
+        "voicing": "Quartal",
+        "role": "extra"
+      },
+      {
+        "pad": 13,
+        "root": "Gb",
+        "quality": "dim7",
+        "octave": -1,
+        "spread": 1,
+        "inversion": 3,
+        "voicing": "Drop 2",
+        "role": "extra"
+      },
+      {
+        "pad": 14,
+        "root": "G",
+        "quality": "m9",
+        "octave": -1,
+        "spread": 1,
+        "inversion": 1,
+        "voicing": "Drop 3",
+        "role": "changes"
+      },
+      {
+        "pad": 15,
+        "root": "Ab",
+        "quality": "maj7",
+        "octave": 0,
+        "spread": 0,
+        "inversion": 0,
+        "voicing": "Drop 3",
+        "role": "extra"
+      },
+      {
+        "pad": 16,
+        "root": "A",
+        "quality": "m7b5",
+        "octave": -1,
+        "spread": 1,
+        "inversion": 0,
+        "voicing": "Rootless A",
+        "role": "extra"
+      },
+      {
+        "pad": 17,
+        "root": "Bb",
+        "quality": "maj7",
+        "octave": -2,
+        "spread": 1,
+        "inversion": 3,
+        "voicing": "Rootless B",
+        "role": "extra"
+      },
+      {
+        "pad": 18,
+        "root": "B",
+        "quality": "m7b5",
+        "octave": -1,
+        "spread": 1,
+        "inversion": 0,
+        "voicing": "Shell",
+        "role": "extra"
+      },
+      {
+        "pad": 19,
+        "root": "C",
+        "quality": "m7",
+        "octave": -1,
+        "spread": 0,
+        "inversion": 0,
+        "voicing": "Quartal",
+        "role": "extra"
+      },
+      {
+        "pad": 20,
+        "root": "Db",
+        "quality": "7",
+        "octave": -1,
+        "spread": 1,
+        "inversion": 0,
+        "voicing": "Drop 2",
+        "role": "extra"
+      },
+      {
+        "pad": 21,
+        "root": "D",
+        "quality": "7",
+        "octave": -2,
+        "spread": 1,
+        "inversion": 3,
+        "voicing": "Drop 3",
+        "role": "extra"
+      },
+      {
+        "pad": 22,
+        "root": "Eb",
+        "quality": "maj7",
+        "octave": -2,
+        "spread": 1,
+        "inversion": 0,
+        "voicing": "Rootless A",
+        "role": "extra"
+      },
+      {
+        "pad": 23,
+        "root": "E",
+        "quality": "m7b5",
+        "octave": -2,
+        "spread": 1,
+        "inversion": 3,
+        "voicing": "Rootless B",
+        "role": "extra"
+      },
+      {
+        "pad": 24,
+        "root": "F",
+        "quality": "7",
+        "octave": -1,
+        "spread": 0,
+        "inversion": 0,
+        "voicing": "Shell",
+        "role": "extra"
+      },
+      {
+        "pad": 25,
+        "root": "Gb",
+        "quality": "dim7",
+        "octave": -2,
+        "spread": 1,
+        "inversion": 3,
+        "voicing": "Drop 2",
+        "role": "extra"
+      },
+      {
+        "pad": 26,
+        "root": "G",
+        "quality": "m7",
+        "octave": -2,
+        "spread": 1,
+        "inversion": 1,
+        "voicing": "Drop 2",
+        "role": "extra"
+      }
+    ]
+  },
+  {
+    "name": "ALL THE THINGS",
+    "key": "Ab major",
+    "changes": [
+      0,
+      5,
+      10,
+      3,
+      8,
+      2,
+      7,
+      19,
+      0,
+      17,
+      22,
+      3,
+      4,
+      9,
+      14,
+      1,
+      6,
+      11,
+      13,
+      0,
+      5,
+      10,
+      3,
+      8,
+      20,
+      19,
+      18,
+      5,
+      10,
+      3
+    ],
+    "pads": [
+      {
+        "pad": 0,
+        "root": "F",
+        "quality": "m7",
+        "octave": 0,
+        "spread": 1,
+        "inversion": 3,
+        "voicing": "Drop 2",
+        "role": "changes"
+      },
+      {
+        "pad": 1,
+        "root": "Gb",
+        "quality": "m7b5",
+        "octave": 1,
+        "spread": 0,
+        "inversion": 0,
+        "voicing": "Drop 3",
+        "role": "changes"
+      },
+      {
+        "pad": 2,
+        "root": "G",
+        "quality": "7",
+        "octave": 0,
+        "spread": 1,
+        "inversion": 1,
+        "voicing": "Upper Struct",
+        "role": "changes"
+      },
+      {
+        "pad": 3,
+        "root": "Ab",
+        "quality": "maj7",
+        "octave": 0,
+        "spread": 0,
+        "inversion": 3,
+        "voicing": "Drop 3",
+        "role": "changes"
+      },
+      {
+        "pad": 4,
+        "root": "A",
+        "quality": "m7",
+        "octave": 0,
+        "spread": 0,
+        "inversion": 3,
+        "voicing": "Drop 3",
+        "role": "changes"
+      },
+      {
+        "pad": 5,
+        "root": "Bb",
+        "quality": "m7",
+        "octave": 0,
+        "spread": 0,
+        "inversion": 3,
+        "voicing": "Drop 3",
+        "role": "changes"
+      },
+      {
+        "pad": 6,
+        "root": "B",
+        "quality": "7",
+        "octave": -1,
+        "spread": 1,
+        "inversion": 3,
+        "voicing": "Rootless B",
+        "role": "changes"
+      },
+      {
+        "pad": 7,
+        "root": "C",
+        "quality": "maj7",
+        "octave": 0,
+        "spread": 0,
+        "inversion": 3,
+        "voicing": "Drop 3",
+        "role": "changes"
+      },
+      {
+        "pad": 8,
+        "root": "Db",
+        "quality": "maj7",
+        "octave": -1,
+        "spread": 1,
+        "inversion": 3,
+        "voicing": "Close",
+        "role": "changes"
+      },
+      {
+        "pad": 9,
+        "root": "D",
+        "quality": "7",
+        "octave": 0,
+        "spread": 0,
+        "inversion": 0,
+        "voicing": "Rootless B",
+        "role": "changes"
+      },
+      {
+        "pad": 10,
+        "root": "Eb",
+        "quality": "7",
+        "octave": 0,
+        "spread": 0,
+        "inversion": 0,
+        "voicing": "Rootless B",
+        "role": "changes"
+      },
+      {
+        "pad": 11,
+        "root": "E",
+        "quality": "maj7",
+        "octave": 0,
+        "spread": 0,
+        "inversion": 0,
+        "voicing": "Drop 3",
+        "role": "changes"
+      },
+      {
+        "pad": 12,
+        "root": "F",
+        "quality": "m7",
+        "octave": -1,
+        "spread": 1,
+        "inversion": 3,
+        "voicing": "Drop 2",
+        "role": "extra"
+      },
+      {
+        "pad": 13,
+        "root": "Gb",
+        "quality": "7",
+        "octave": -1,
+        "spread": 1,
+        "inversion": 0,
+        "voicing": "Upper Struct",
+        "role": "changes"
+      },
+      {
+        "pad": 14,
+        "root": "G",
+        "quality": "maj7",
+        "octave": -1,
+        "spread": 0,
+        "inversion": 3,
+        "voicing": "Drop 3",
+        "role": "changes"
+      },
+      {
+        "pad": 15,
+        "root": "Ab",
+        "quality": "maj7",
+        "octave": 0,
+        "spread": 0,
+        "inversion": 0,
+        "voicing": "Drop 3",
+        "role": "extra"
+      },
+      {
+        "pad": 16,
+        "root": "A",
+        "quality": "m7",
+        "octave": -1,
+        "spread": 1,
+        "inversion": 0,
+        "voicing": "Rootless A",
+        "role": "extra"
+      },
+      {
+        "pad": 17,
+        "root": "Bb",
+        "quality": "7",
+        "octave": -2,
+        "spread": 1,
+        "inversion": 3,
+        "voicing": "Rootless A",
+        "role": "changes"
+      },
+      {
+        "pad": 18,
+        "root": "B",
+        "quality": "dim7",
+        "octave": -1,
+        "spread": 0,
+        "inversion": 3,
+        "voicing": "Drop 3",
+        "role": "changes"
+      },
+      {
+        "pad": 19,
+        "root": "C",
+        "quality": "m7",
+        "octave": -1,
+        "spread": 1,
+        "inversion": 1,
+        "voicing": "Rootless B",
+        "role": "changes"
+      },
+      {
+        "pad": 20,
+        "root": "Db",
+        "quality": "m7",
+        "octave": -1,
+        "spread": 0,
+        "inversion": 1,
+        "voicing": "Rootless A",
+        "role": "changes"
+      },
+      {
+        "pad": 21,
+        "root": "D",
+        "quality": "7",
+        "octave": -1,
+        "spread": 0,
+        "inversion": 0,
+        "voicing": "Rootless B",
+        "role": "extra"
+      },
+      {
+        "pad": 22,
+        "root": "Eb",
+        "quality": "maj7",
+        "octave": -2,
+        "spread": 1,
+        "inversion": 3,
+        "voicing": "Drop 2",
+        "role": "changes"
+      },
+      {
+        "pad": 23,
+        "root": "E",
+        "quality": "maj7",
+        "octave": -1,
+        "spread": 0,
+        "inversion": 0,
+        "voicing": "Shell",
+        "role": "extra"
+      },
+      {
+        "pad": 24,
+        "root": "F",
+        "quality": "m7",
+        "octave": -2,
+        "spread": 1,
+        "inversion": 0,
+        "voicing": "Quartal",
+        "role": "extra"
+      },
+      {
+        "pad": 25,
+        "root": "Gb",
+        "quality": "m7b5",
+        "octave": -1,
+        "spread": 0,
+        "inversion": 0,
+        "voicing": "Drop 2",
+        "role": "extra"
+      },
+      {
+        "pad": 26,
+        "root": "G",
+        "quality": "7",
+        "octave": -1,
+        "spread": 0,
+        "inversion": 0,
+        "voicing": "Drop 3",
+        "role": "extra"
+      }
+    ]
+  },
+  {
+    "name": "BLUE IN GREEN",
+    "key": "D minor",
+    "changes": [
+      5,
+      4,
+      9,
+      8,
+      7,
+      0,
+      5,
+      11,
+      16,
+      21
+    ],
+    "pads": [
+      {
+        "pad": 0,
+        "root": "F",
+        "quality": "7",
+        "octave": 0,
+        "spread": 1,
+        "inversion": 1,
+        "voicing": "Rootless B",
+        "role": "changes"
+      },
+      {
+        "pad": 1,
+        "root": "Gb",
+        "quality": "m7b5",
+        "octave": 1,
+        "spread": 0,
+        "inversion": 0,
+        "voicing": "Drop 2",
+        "role": "extra"
+      },
+      {
+        "pad": 2,
+        "root": "G",
+        "quality": "maj9",
+        "octave": 0,
+        "spread": 1,
+        "inversion": 1,
+        "voicing": "Drop 3",
+        "role": "extra"
+      },
+      {
+        "pad": 3,
+        "root": "Ab",
+        "quality": "7",
+        "octave": -1,
+        "spread": 1,
+        "inversion": 3,
+        "voicing": "Rootless A",
+        "role": "extra"
+      },
+      {
+        "pad": 4,
+        "root": "A",
+        "quality": "7",
+        "octave": -1,
+        "spread": 1,
+        "inversion": 3,
+        "voicing": "Rootless A",
+        "role": "changes"
+      },
+      {
+        "pad": 5,
+        "root": "Bb",
+        "quality": "maj7",
+        "octave": 0,
+        "spread": 0,
+        "inversion": 3,
+        "voicing": "Drop 3",
+        "role": "changes"
+      },
+      {
+        "pad": 6,
+        "root": "B",
+        "quality": "m7b5",
+        "octave": 0,
+        "spread": 1,
+        "inversion": 0,
+        "voicing": "Rootless B",
+        "role": "extra"
+      },
+      {
+        "pad": 7,
+        "root": "C",
+        "quality": "m7",
+        "octave": 0,
+        "spread": 1,
+        "inversion": 0,
+        "voicing": "Rootless B",
+        "role": "changes"
+      },
+      {
+        "pad": 8,
+        "root": "Db",
+        "quality": "7",
+        "octave": -1,
+        "spread": 1,
+        "inversion": 3,
+        "voicing": "Rootless B",
+        "role": "changes"
+      },
+      {
+        "pad": 9,
+        "root": "D",
+        "quality": "m7",
+        "octave": -1,
+        "spread": 1,
+        "inversion": 3,
+        "voicing": "Rootless B",
+        "role": "changes"
+      },
+      {
+        "pad": 10,
+        "root": "Eb",
+        "quality": "maj7",
+        "octave": 0,
+        "spread": 0,
+        "inversion": 0,
+        "voicing": "Shell",
+        "role": "extra"
+      },
+      {
+        "pad": 11,
+        "root": "E",
+        "quality": "7",
+        "octave": -1,
+        "spread": 0,
+        "inversion": 0,
+        "voicing": "Quartal",
+        "role": "changes"
+      },
+      {
+        "pad": 12,
+        "root": "F",
+        "quality": "7",
+        "octave": -2,
+        "spread": 1,
+        "inversion": 1,
+        "voicing": "Quartal",
+        "role": "extra"
+      },
+      {
+        "pad": 13,
+        "root": "Gb",
+        "quality": "m7b5",
+        "octave": 0,
+        "spread": 0,
+        "inversion": 0,
+        "voicing": "Drop 2",
+        "role": "extra"
+      },
+      {
+        "pad": 14,
+        "root": "G",
+        "quality": "maj9",
+        "octave": -1,
+        "spread": 1,
+        "inversion": 1,
+        "voicing": "Drop 3",
+        "role": "extra"
+      },
+      {
+        "pad": 15,
+        "root": "Ab",
+        "quality": "7",
+        "octave": -2,
+        "spread": 1,
+        "inversion": 3,
+        "voicing": "Rootless A",
+        "role": "extra"
+      },
+      {
+        "pad": 16,
+        "root": "A",
+        "quality": "m7",
+        "octave": -1,
+        "spread": 1,
+        "inversion": 1,
+        "voicing": "Rootless B",
+        "role": "changes"
+      },
+      {
+        "pad": 17,
+        "root": "Bb",
+        "quality": "maj7",
+        "octave": -2,
+        "spread": 1,
+        "inversion": 3,
+        "voicing": "Rootless B",
+        "role": "extra"
+      },
+      {
+        "pad": 18,
+        "root": "B",
+        "quality": "m7b5",
+        "octave": -1,
+        "spread": 1,
+        "inversion": 0,
+        "voicing": "Shell",
+        "role": "extra"
+      },
+      {
+        "pad": 19,
+        "root": "C",
+        "quality": "m7",
+        "octave": -1,
+        "spread": 0,
+        "inversion": 0,
+        "voicing": "Quartal",
+        "role": "extra"
+      },
+      {
+        "pad": 20,
+        "root": "Db",
+        "quality": "7",
+        "octave": -1,
+        "spread": 1,
+        "inversion": 0,
+        "voicing": "Drop 2",
+        "role": "extra"
+      },
+      {
+        "pad": 21,
+        "root": "D",
+        "quality": "m9",
+        "octave": -2,
+        "spread": 1,
+        "inversion": 4,
+        "voicing": "Drop 2",
+        "role": "changes"
+      },
+      {
+        "pad": 22,
+        "root": "Eb",
+        "quality": "maj7",
+        "octave": -2,
+        "spread": 1,
+        "inversion": 3,
+        "voicing": "Drop 3",
+        "role": "extra"
+      },
+      {
+        "pad": 23,
+        "root": "E",
+        "quality": "7",
+        "octave": -2,
+        "spread": 1,
+        "inversion": 0,
+        "voicing": "Rootless A",
+        "role": "extra"
+      },
+      {
+        "pad": 24,
+        "root": "F",
+        "quality": "7",
+        "octave": -2,
+        "spread": 1,
+        "inversion": 1,
+        "voicing": "Rootless B",
+        "role": "extra"
+      },
+      {
+        "pad": 25,
+        "root": "Gb",
+        "quality": "m7b5",
+        "octave": -1,
+        "spread": 0,
+        "inversion": 0,
+        "voicing": "Shell",
+        "role": "extra"
+      },
+      {
+        "pad": 26,
+        "root": "G",
+        "quality": "maj9",
+        "octave": -2,
+        "spread": 1,
+        "inversion": 1,
+        "voicing": "Drop 2",
+        "role": "extra"
+      }
+    ]
+  },
+  {
+    "name": "MAIDEN VOYAGE",
+    "key": "D modal",
+    "changes": [
+      9,
+      9,
+      0,
+      0,
+      9,
+      9,
+      0,
+      0,
+      10,
+      10,
+      8,
+      8,
+      9,
+      9
+    ],
+    "pads": [
+      {
+        "pad": 0,
+        "root": "F",
+        "quality": "9sus4",
+        "octave": 0,
+        "spread": 1,
+        "inversion": 1,
+        "voicing": "Quartal",
+        "role": "changes"
+      },
+      {
+        "pad": 1,
+        "root": "Gb",
+        "quality": "m7b5",
+        "octave": 1,
+        "spread": 0,
+        "inversion": 0,
+        "voicing": "Drop 2",
+        "role": "extra"
+      },
+      {
+        "pad": 2,
+        "root": "G",
+        "quality": "maj9",
+        "octave": 0,
+        "spread": 1,
+        "inversion": 1,
+        "voicing": "Drop 3",
+        "role": "extra"
+      },
+      {
+        "pad": 3,
+        "root": "Ab",
+        "quality": "7",
+        "octave": -1,
+        "spread": 1,
+        "inversion": 3,
+        "voicing": "Rootless A",
+        "role": "extra"
+      },
+      {
+        "pad": 4,
+        "root": "A",
+        "quality": "m9",
+        "octave": 0,
+        "spread": 1,
+        "inversion": 0,
+        "voicing": "Rootless B",
+        "role": "extra"
+      },
+      {
+        "pad": 5,
+        "root": "Bb",
+        "quality": "maj7",
+        "octave": 0,
+        "spread": 1,
+        "inversion": 0,
+        "voicing": "Shell",
+        "role": "extra"
+      },
+      {
+        "pad": 6,
+        "root": "B",
+        "quality": "m7b5",
+        "octave": 0,
+        "spread": 1,
+        "inversion": 1,
+        "voicing": "Drop 2",
+        "role": "extra"
+      },
+      {
+        "pad": 7,
+        "root": "C",
+        "quality": "7",
+        "octave": 0,
+        "spread": 1,
+        "inversion": 0,
+        "voicing": "Drop 2",
+        "role": "extra"
+      },
+      {
+        "pad": 8,
+        "root": "Db",
+        "quality": "9sus4",
+        "octave": -1,
+        "spread": 1,
+        "inversion": 3,
+        "voicing": "Quartal",
+        "role": "changes"
+      },
+      {
+        "pad": 9,
+        "root": "D",
+        "quality": "9sus4",
+        "octave": -1,
+        "spread": 1,
+        "inversion": 3,
+        "voicing": "Quartal",
+        "role": "changes"
+      },
+      {
+        "pad": 10,
+        "root": "Eb",
+        "quality": "9sus4",
+        "octave": -1,
+        "spread": 1,
+        "inversion": 1,
+        "voicing": "Quartal",
+        "role": "changes"
+      },
+      {
+        "pad": 11,
+        "root": "E",
+        "quality": "m7",
+        "octave": -1,
+        "spread": 1,
+        "inversion": 3,
+        "voicing": "Drop 3",
+        "role": "extra"
+      },
+      {
+        "pad": 12,
+        "root": "F",
+        "quality": "9sus4",
+        "octave": -1,
+        "spread": 1,
+        "inversion": 0,
+        "voicing": "Rootless A",
+        "role": "extra"
+      },
+      {
+        "pad": 13,
+        "root": "Gb",
+        "quality": "m7b5",
+        "octave": -1,
+        "spread": 1,
+        "inversion": 1,
+        "voicing": "Rootless B",
+        "role": "extra"
+      },
+      {
+        "pad": 14,
+        "root": "G",
+        "quality": "maj9",
+        "octave": 0,
+        "spread": 0,
+        "inversion": 0,
+        "voicing": "Shell",
+        "role": "extra"
+      },
+      {
+        "pad": 15,
+        "root": "Ab",
+        "quality": "7",
+        "octave": -2,
+        "spread": 1,
+        "inversion": 0,
+        "voicing": "Quartal",
+        "role": "extra"
+      },
+      {
+        "pad": 16,
+        "root": "A",
+        "quality": "m9",
+        "octave": -1,
+        "spread": 1,
+        "inversion": 1,
+        "voicing": "Drop 2",
+        "role": "extra"
+      },
+      {
+        "pad": 17,
+        "root": "Bb",
+        "quality": "maj7",
+        "octave": -1,
+        "spread": 0,
+        "inversion": 3,
+        "voicing": "Drop 3",
+        "role": "extra"
+      },
+      {
+        "pad": 18,
+        "root": "B",
+        "quality": "m7b5",
+        "octave": -1,
+        "spread": 0,
+        "inversion": 1,
+        "voicing": "Rootless A",
+        "role": "extra"
+      },
+      {
+        "pad": 19,
+        "root": "C",
+        "quality": "7",
+        "octave": -2,
+        "spread": 1,
+        "inversion": 3,
+        "voicing": "Rootless B",
+        "role": "extra"
+      },
+      {
+        "pad": 20,
+        "root": "Db",
+        "quality": "9sus4",
+        "octave": -2,
+        "spread": 1,
+        "inversion": 4,
+        "voicing": "Close",
+        "role": "extra"
+      },
+      {
+        "pad": 21,
+        "root": "D",
+        "quality": "9sus4",
+        "octave": -2,
+        "spread": 0,
+        "inversion": 4,
+        "voicing": "Quartal",
+        "role": "extra"
+      },
+      {
+        "pad": 22,
+        "root": "Eb",
+        "quality": "9sus4",
+        "octave": -1,
+        "spread": 0,
+        "inversion": 0,
+        "voicing": "Drop 2",
+        "role": "extra"
+      },
+      {
+        "pad": 23,
+        "root": "E",
+        "quality": "m7",
+        "octave": -2,
+        "spread": 1,
+        "inversion": 3,
+        "voicing": "Drop 3",
+        "role": "extra"
+      },
+      {
+        "pad": 24,
+        "root": "F",
+        "quality": "9sus4",
+        "octave": -2,
+        "spread": 1,
+        "inversion": 0,
+        "voicing": "Rootless A",
+        "role": "extra"
+      },
+      {
+        "pad": 25,
+        "root": "Gb",
+        "quality": "m7b5",
+        "octave": -2,
+        "spread": 1,
+        "inversion": 1,
+        "voicing": "Rootless B",
+        "role": "extra"
+      },
+      {
+        "pad": 26,
+        "root": "G",
+        "quality": "maj9",
+        "octave": -1,
+        "spread": 0,
+        "inversion": 0,
+        "voicing": "Shell",
+        "role": "extra"
+      }
+    ]
+  },
+  {
+    "name": "SO WHAT",
+    "key": "D Dorian",
+    "changes": [
+      9,
+      9,
+      9,
+      9,
+      10,
+      10,
+      9,
+      9
+    ],
+    "pads": [
+      {
+        "pad": 0,
+        "root": "F",
+        "quality": "maj9",
+        "octave": 1,
+        "spread": 0,
+        "inversion": 0,
+        "voicing": "Drop 2",
+        "role": "extra"
+      },
+      {
+        "pad": 1,
+        "root": "Gb",
+        "quality": "7",
+        "octave": 1,
+        "spread": 0,
+        "inversion": 0,
+        "voicing": "Drop 3",
+        "role": "extra"
+      },
+      {
+        "pad": 2,
+        "root": "G",
+        "quality": "9",
+        "octave": 0,
+        "spread": 1,
+        "inversion": 0,
+        "voicing": "Rootless A",
+        "role": "extra"
+      },
+      {
+        "pad": 3,
+        "root": "Ab",
+        "quality": "7",
+        "octave": 0,
+        "spread": 1,
+        "inversion": 0,
+        "voicing": "Rootless B",
+        "role": "extra"
+      },
+      {
+        "pad": 4,
+        "root": "A",
+        "quality": "m9",
+        "octave": 0,
+        "spread": 0,
+        "inversion": 0,
+        "voicing": "Quartal",
+        "role": "extra"
+      },
+      {
+        "pad": 5,
+        "root": "Bb",
+        "quality": "maj7",
+        "octave": 0,
+        "spread": 1,
+        "inversion": 1,
+        "voicing": "Drop 2",
+        "role": "extra"
+      },
+      {
+        "pad": 6,
+        "root": "B",
+        "quality": "m7b5",
+        "octave": 0,
+        "spread": 0,
+        "inversion": 3,
+        "voicing": "Drop 3",
+        "role": "extra"
+      },
+      {
+        "pad": 7,
+        "root": "C",
+        "quality": "maj7",
+        "octave": -1,
+        "spread": 1,
+        "inversion": 1,
+        "voicing": "Rootless A",
+        "role": "extra"
+      },
+      {
+        "pad": 8,
+        "root": "Db",
+        "quality": "7",
+        "octave": -1,
+        "spread": 1,
+        "inversion": 3,
+        "voicing": "Rootless B",
+        "role": "extra"
+      },
+      {
+        "pad": 9,
+        "root": "D",
+        "quality": "m7",
+        "octave": -1,
+        "spread": 0,
+        "inversion": 0,
+        "voicing": "Quartal",
+        "role": "changes"
+      },
+      {
+        "pad": 10,
+        "root": "Eb",
+        "quality": "m7",
+        "octave": -1,
+        "spread": 0,
+        "inversion": 0,
+        "voicing": "Quartal",
+        "role": "changes"
+      },
+      {
+        "pad": 11,
+        "root": "E",
+        "quality": "m7",
+        "octave": -1,
+        "spread": 0,
+        "inversion": 0,
+        "voicing": "Quartal",
+        "role": "extra"
+      },
+      {
+        "pad": 12,
+        "root": "F",
+        "quality": "maj9",
+        "octave": 0,
+        "spread": 0,
+        "inversion": 0,
+        "voicing": "Drop 2",
+        "role": "extra"
+      },
+      {
+        "pad": 13,
+        "root": "Gb",
+        "quality": "7",
+        "octave": 0,
+        "spread": 0,
+        "inversion": 0,
+        "voicing": "Drop 3",
+        "role": "extra"
+      },
+      {
+        "pad": 14,
+        "root": "G",
+        "quality": "9",
+        "octave": -1,
+        "spread": 1,
+        "inversion": 0,
+        "voicing": "Rootless A",
+        "role": "extra"
+      },
+      {
+        "pad": 15,
+        "root": "Ab",
+        "quality": "7",
+        "octave": -1,
+        "spread": 1,
+        "inversion": 0,
+        "voicing": "Rootless B",
+        "role": "extra"
+      },
+      {
+        "pad": 16,
+        "root": "A",
+        "quality": "m9",
+        "octave": -1,
+        "spread": 0,
+        "inversion": 0,
+        "voicing": "Quartal",
+        "role": "extra"
+      },
+      {
+        "pad": 17,
+        "root": "Bb",
+        "quality": "maj7",
+        "octave": -1,
+        "spread": 1,
+        "inversion": 1,
+        "voicing": "Drop 2",
+        "role": "extra"
+      },
+      {
+        "pad": 18,
+        "root": "B",
+        "quality": "m7b5",
+        "octave": -1,
+        "spread": 0,
+        "inversion": 3,
+        "voicing": "Drop 3",
+        "role": "extra"
+      },
+      {
+        "pad": 19,
+        "root": "C",
+        "quality": "maj7",
+        "octave": -2,
+        "spread": 1,
+        "inversion": 1,
+        "voicing": "Rootless A",
+        "role": "extra"
+      },
+      {
+        "pad": 20,
+        "root": "Db",
+        "quality": "7",
+        "octave": -2,
+        "spread": 1,
+        "inversion": 3,
+        "voicing": "Rootless B",
+        "role": "extra"
+      },
+      {
+        "pad": 21,
+        "root": "D",
+        "quality": "m9",
+        "octave": -1,
+        "spread": 0,
+        "inversion": 0,
+        "voicing": "Quartal",
+        "role": "extra"
+      },
+      {
+        "pad": 22,
+        "root": "Eb",
+        "quality": "m9",
+        "octave": -1,
+        "spread": 0,
+        "inversion": 0,
+        "voicing": "Drop 2",
+        "role": "extra"
+      },
+      {
+        "pad": 23,
+        "root": "E",
+        "quality": "m7",
+        "octave": -2,
+        "spread": 0,
+        "inversion": 0,
+        "voicing": "Quartal",
+        "role": "extra"
+      },
+      {
+        "pad": 24,
+        "root": "F",
+        "quality": "maj9",
+        "octave": -2,
+        "spread": 1,
+        "inversion": 0,
+        "voicing": "Rootless A",
+        "role": "extra"
+      },
+      {
+        "pad": 25,
+        "root": "Gb",
+        "quality": "7",
+        "octave": -2,
+        "spread": 1,
+        "inversion": 1,
+        "voicing": "Rootless B",
+        "role": "extra"
+      },
+      {
+        "pad": 26,
+        "root": "G",
+        "quality": "9",
+        "octave": -1,
+        "spread": 0,
+        "inversion": 0,
+        "voicing": "Shell",
+        "role": "extra"
+      }
+    ]
+  },
+  {
+    "name": "SOLAR",
+    "key": "C minor",
+    "changes": [
+      7,
+      7,
+      2,
+      19,
+      0,
+      0,
+      12,
+      5,
+      10,
+      22,
+      3,
+      8,
+      9,
+      14,
+      7
+    ],
+    "pads": [
+      {
+        "pad": 0,
+        "root": "F",
+        "quality": "maj7",
+        "octave": 0,
+        "spread": 1,
+        "inversion": 3,
+        "voicing": "Drop 2",
+        "role": "changes"
+      },
+      {
+        "pad": 1,
+        "root": "Gb",
+        "quality": "7",
+        "octave": 1,
+        "spread": 0,
+        "inversion": 0,
+        "voicing": "Drop 2",
+        "role": "extra"
+      },
+      {
+        "pad": 2,
+        "root": "G",
+        "quality": "m7",
+        "octave": 1,
+        "spread": 0,
+        "inversion": 0,
+        "voicing": "Drop 3",
+        "role": "changes"
+      },
+      {
+        "pad": 3,
+        "root": "Ab",
+        "quality": "7",
+        "octave": 0,
+        "spread": 1,
+        "inversion": 1,
+        "voicing": "Upper Struct",
+        "role": "changes"
+      },
+      {
+        "pad": 4,
+        "root": "A",
+        "quality": "m7b5",
+        "octave": 1,
+        "spread": 0,
+        "inversion": 0,
+        "voicing": "Drop 3",
+        "role": "extra"
+      },
+      {
+        "pad": 5,
+        "root": "Bb",
+        "quality": "7",
+        "octave": -1,
+        "spread": 1,
+        "inversion": 3,
+        "voicing": "Rootless A",
+        "role": "changes"
+      },
+      {
+        "pad": 6,
+        "root": "B",
+        "quality": "dim7",
+        "octave": 0,
+        "spread": 1,
+        "inversion": 0,
+        "voicing": "Rootless A",
+        "role": "extra"
+      },
+      {
+        "pad": 7,
+        "root": "C",
+        "quality": "m(maj7)",
+        "octave": -1,
+        "spread": 1,
+        "inversion": 3,
+        "voicing": "Close",
+        "role": "changes"
+      },
+      {
+        "pad": 8,
+        "root": "Db",
+        "quality": "maj7",
+        "octave": -1,
+        "spread": 1,
+        "inversion": 3,
+        "voicing": "Close",
+        "role": "changes"
+      },
+      {
+        "pad": 9,
+        "root": "D",
+        "quality": "m7b5",
+        "octave": -1,
+        "spread": 1,
+        "inversion": 3,
+        "voicing": "Rootless B",
+        "role": "changes"
+      },
+      {
+        "pad": 10,
+        "root": "Eb",
+        "quality": "maj7",
+        "octave": -1,
+        "spread": 1,
+        "inversion": 3,
+        "voicing": "Close",
+        "role": "changes"
+      },
+      {
+        "pad": 11,
+        "root": "E",
+        "quality": "m7b5",
+        "octave": -1,
+        "spread": 1,
+        "inversion": 3,
+        "voicing": "Rootless B",
+        "role": "extra"
+      },
+      {
+        "pad": 12,
+        "root": "F",
+        "quality": "m7",
+        "octave": -1,
+        "spread": 1,
+        "inversion": 3,
+        "voicing": "Drop 2",
+        "role": "changes"
+      },
+      {
+        "pad": 13,
+        "root": "Gb",
+        "quality": "7",
+        "octave": 0,
+        "spread": 0,
+        "inversion": 0,
+        "voicing": "Shell",
+        "role": "extra"
+      },
+      {
+        "pad": 14,
+        "root": "G",
+        "quality": "7",
+        "octave": -1,
+        "spread": 1,
+        "inversion": 1,
+        "voicing": "Upper Struct",
+        "role": "changes"
+      },
+      {
+        "pad": 15,
+        "root": "Ab",
+        "quality": "7",
+        "octave": -2,
+        "spread": 1,
+        "inversion": 0,
+        "voicing": "Quartal",
+        "role": "extra"
+      },
+      {
+        "pad": 16,
+        "root": "A",
+        "quality": "m7b5",
+        "octave": -1,
+        "spread": 1,
+        "inversion": 1,
+        "voicing": "Drop 2",
+        "role": "extra"
+      },
+      {
+        "pad": 17,
+        "root": "Bb",
+        "quality": "7",
+        "octave": -1,
+        "spread": 0,
+        "inversion": 3,
+        "voicing": "Drop 3",
+        "role": "extra"
+      },
+      {
+        "pad": 18,
+        "root": "B",
+        "quality": "dim7",
+        "octave": -1,
+        "spread": 1,
+        "inversion": 0,
+        "voicing": "Rootless A",
+        "role": "extra"
+      },
+      {
+        "pad": 19,
+        "root": "C",
+        "quality": "7",
+        "octave": -2,
+        "spread": 1,
+        "inversion": 3,
+        "voicing": "Rootless B",
+        "role": "changes"
+      },
+      {
+        "pad": 20,
+        "root": "Db",
+        "quality": "maj7",
+        "octave": -2,
+        "spread": 1,
+        "inversion": 3,
+        "voicing": "Rootless B",
+        "role": "extra"
+      },
+      {
+        "pad": 21,
+        "root": "D",
+        "quality": "m7b5",
+        "octave": -1,
+        "spread": 1,
+        "inversion": 0,
+        "voicing": "Shell",
+        "role": "extra"
+      },
+      {
+        "pad": 22,
+        "root": "Eb",
+        "quality": "m7",
+        "octave": -2,
+        "spread": 1,
+        "inversion": 3,
+        "voicing": "Rootless B",
+        "role": "changes"
+      },
+      {
+        "pad": 23,
+        "root": "E",
+        "quality": "m7b5",
+        "octave": -2,
+        "spread": 1,
+        "inversion": 3,
+        "voicing": "Drop 2",
+        "role": "extra"
+      },
+      {
+        "pad": 24,
+        "root": "F",
+        "quality": "maj7",
+        "octave": -1,
+        "spread": 0,
+        "inversion": 0,
+        "voicing": "Drop 2",
+        "role": "extra"
+      },
+      {
+        "pad": 25,
+        "root": "Gb",
+        "quality": "7",
+        "octave": -1,
+        "spread": 0,
+        "inversion": 0,
+        "voicing": "Drop 3",
+        "role": "extra"
+      },
+      {
+        "pad": 26,
+        "root": "G",
+        "quality": "m7",
+        "octave": -2,
+        "spread": 1,
+        "inversion": 0,
+        "voicing": "Rootless A",
+        "role": "extra"
+      }
+    ]
+  },
+  {
+    "name": "STELLA",
+    "key": "Bb major",
+    "changes": [
+      11,
+      4,
+      7,
+      0,
+      12,
+      5,
+      10,
+      3,
+      17,
+      11,
+      4,
+      9,
+      2,
+      19,
+      0,
+      17,
+      3,
+      17,
+      21,
+      2,
+      7,
+      0,
+      17
+    ],
+    "pads": [
+      {
+        "pad": 0,
+        "root": "F",
+        "quality": "7",
+        "octave": 0,
+        "spread": 1,
+        "inversion": 0,
+        "voicing": "Rootless A",
+        "role": "changes"
+      },
+      {
+        "pad": 1,
+        "root": "Gb",
+        "quality": "maj7",
+        "octave": 1,
+        "spread": 0,
+        "inversion": 0,
+        "voicing": "Drop 2",
+        "role": "extra"
+      },
+      {
+        "pad": 2,
+        "root": "G",
+        "quality": "7",
+        "octave": 0,
+        "spread": 1,
+        "inversion": 0,
+        "voicing": "Upper Struct",
+        "role": "changes"
+      },
+      {
+        "pad": 3,
+        "root": "Ab",
+        "quality": "7",
+        "octave": -1,
+        "spread": 1,
+        "inversion": 1,
+        "voicing": "Quartal",
+        "role": "changes"
+      },
+      {
+        "pad": 4,
+        "root": "A",
+        "quality": "7",
+        "octave": -1,
+        "spread": 1,
+        "inversion": 3,
+        "voicing": "Rootless A",
+        "role": "changes"
+      },
+      {
+        "pad": 5,
+        "root": "Bb",
+        "quality": "7",
+        "octave": -1,
+        "spread": 1,
+        "inversion": 3,
+        "voicing": "Rootless A",
+        "role": "changes"
+      },
+      {
+        "pad": 6,
+        "root": "B",
+        "quality": "maj7",
+        "octave": 0,
+        "spread": 0,
+        "inversion": 3,
+        "voicing": "Drop 3",
+        "role": "extra"
+      },
+      {
+        "pad": 7,
+        "root": "C",
+        "quality": "m7",
+        "octave": 0,
+        "spread": 1,
+        "inversion": 0,
+        "voicing": "Rootless B",
+        "role": "changes"
+      },
+      {
+        "pad": 8,
+        "root": "Db",
+        "quality": "7",
+        "octave": -1,
+        "spread": 1,
+        "inversion": 1,
+        "voicing": "Rootless A",
+        "role": "extra"
+      },
+      {
+        "pad": 9,
+        "root": "D",
+        "quality": "m7b5",
+        "octave": -1,
+        "spread": 1,
+        "inversion": 3,
+        "voicing": "Rootless B",
+        "role": "changes"
+      },
+      {
+        "pad": 10,
+        "root": "Eb",
+        "quality": "maj7",
+        "octave": -1,
+        "spread": 1,
+        "inversion": 3,
+        "voicing": "Close",
+        "role": "changes"
+      },
+      {
+        "pad": 11,
+        "root": "E",
+        "quality": "m7b5",
+        "octave": -1,
+        "spread": 1,
+        "inversion": 3,
+        "voicing": "Drop 2",
+        "role": "changes"
+      },
+      {
+        "pad": 12,
+        "root": "F",
+        "quality": "m7",
+        "octave": -1,
+        "spread": 1,
+        "inversion": 3,
+        "voicing": "Drop 2",
+        "role": "changes"
+      },
+      {
+        "pad": 13,
+        "root": "Gb",
+        "quality": "maj7",
+        "octave": -1,
+        "spread": 1,
+        "inversion": 1,
+        "voicing": "Rootless B",
+        "role": "extra"
+      },
+      {
+        "pad": 14,
+        "root": "G",
+        "quality": "7",
+        "octave": 0,
+        "spread": 0,
+        "inversion": 0,
+        "voicing": "Shell",
+        "role": "extra"
+      },
+      {
+        "pad": 15,
+        "root": "Ab",
+        "quality": "7",
+        "octave": -2,
+        "spread": 1,
+        "inversion": 0,
+        "voicing": "Quartal",
+        "role": "extra"
+      },
+      {
+        "pad": 16,
+        "root": "A",
+        "quality": "7",
+        "octave": -1,
+        "spread": 1,
+        "inversion": 1,
+        "voicing": "Drop 2",
+        "role": "extra"
+      },
+      {
+        "pad": 17,
+        "root": "Bb",
+        "quality": "maj7",
+        "octave": -1,
+        "spread": 1,
+        "inversion": 0,
+        "voicing": "Close",
+        "role": "changes"
+      },
+      {
+        "pad": 18,
+        "root": "B",
+        "quality": "maj7",
+        "octave": -1,
+        "spread": 0,
+        "inversion": 3,
+        "voicing": "Drop 3",
+        "role": "extra"
+      },
+      {
+        "pad": 19,
+        "root": "C",
+        "quality": "m7b5",
+        "octave": -1,
+        "spread": 1,
+        "inversion": 0,
+        "voicing": "Rootless B",
+        "role": "changes"
+      },
+      {
+        "pad": 20,
+        "root": "Db",
+        "quality": "7",
+        "octave": -2,
+        "spread": 1,
+        "inversion": 1,
+        "voicing": "Rootless A",
+        "role": "extra"
+      },
+      {
+        "pad": 21,
+        "root": "D",
+        "quality": "m7",
+        "octave": -1,
+        "spread": 1,
+        "inversion": 0,
+        "voicing": "Rootless B",
+        "role": "changes"
+      },
+      {
+        "pad": 22,
+        "root": "Eb",
+        "quality": "maj7",
+        "octave": -2,
+        "spread": 1,
+        "inversion": 1,
+        "voicing": "Rootless B",
+        "role": "extra"
+      },
+      {
+        "pad": 23,
+        "root": "E",
+        "quality": "m7b5",
+        "octave": -1,
+        "spread": 0,
+        "inversion": 0,
+        "voicing": "Shell",
+        "role": "extra"
+      },
+      {
+        "pad": 24,
+        "root": "F",
+        "quality": "7",
+        "octave": -3,
+        "spread": 1,
+        "inversion": 1,
+        "voicing": "Quartal",
+        "role": "extra"
+      },
+      {
+        "pad": 25,
+        "root": "Gb",
+        "quality": "maj7",
+        "octave": -1,
+        "spread": 0,
+        "inversion": 0,
+        "voicing": "Drop 2",
+        "role": "extra"
+      },
+      {
+        "pad": 26,
+        "root": "G",
+        "quality": "7",
+        "octave": -1,
+        "spread": 0,
+        "inversion": 0,
+        "voicing": "Drop 3",
+        "role": "extra"
+      }
+    ]
+  },
+  {
+    "name": "ROUND MIDNIGHT",
+    "key": "Eb minor",
+    "changes": [
+      10,
+      22,
+      0,
+      5,
+      22,
+      3,
+      8,
+      6,
+      7,
+      12,
+      17,
+      18,
+      6,
+      4,
+      3,
+      15,
+      0,
+      5,
+      22
+    ],
+    "pads": [
+      {
+        "pad": 0,
+        "root": "F",
+        "quality": "m7b5",
+        "octave": 0,
+        "spread": 1,
+        "inversion": 3,
+        "voicing": "Drop 2",
+        "role": "changes"
+      },
+      {
+        "pad": 1,
+        "root": "Gb",
+        "quality": "7",
+        "octave": 1,
+        "spread": 0,
+        "inversion": 0,
+        "voicing": "Drop 2",
+        "role": "extra"
+      },
+      {
+        "pad": 2,
+        "root": "G",
+        "quality": "m7b5",
+        "octave": 1,
+        "spread": 0,
+        "inversion": 0,
+        "voicing": "Drop 3",
+        "role": "extra"
+      },
+      {
+        "pad": 3,
+        "root": "Ab",
+        "quality": "m7",
+        "octave": 0,
+        "spread": 1,
+        "inversion": 0,
+        "voicing": "Rootless A",
+        "role": "changes"
+      },
+      {
+        "pad": 4,
+        "root": "A",
+        "quality": "7",
+        "octave": 0,
+        "spread": 1,
+        "inversion": 0,
+        "voicing": "Upper Struct",
+        "role": "changes"
+      },
+      {
+        "pad": 5,
+        "root": "Bb",
+        "quality": "7",
+        "octave": -1,
+        "spread": 1,
+        "inversion": 3,
+        "voicing": "Rootless A",
+        "role": "changes"
+      },
+      {
+        "pad": 6,
+        "root": "B",
+        "quality": "maj7",
+        "octave": 0,
+        "spread": 0,
+        "inversion": 3,
+        "voicing": "Drop 3",
+        "role": "changes"
+      },
+      {
+        "pad": 7,
+        "root": "C",
+        "quality": "m7b5",
+        "octave": 0,
+        "spread": 0,
+        "inversion": 3,
+        "voicing": "Drop 3",
+        "role": "changes"
+      },
+      {
+        "pad": 8,
+        "root": "Db",
+        "quality": "7",
+        "octave": -1,
+        "spread": 1,
+        "inversion": 4,
+        "voicing": "Upper Struct",
+        "role": "changes"
+      },
+      {
+        "pad": 9,
+        "root": "D",
+        "quality": "dim7",
+        "octave": 0,
+        "spread": 0,
+        "inversion": 1,
+        "voicing": "Rootless A",
+        "role": "extra"
+      },
+      {
+        "pad": 10,
+        "root": "Eb",
+        "quality": "m(maj9)",
+        "octave": 0,
+        "spread": 0,
+        "inversion": 0,
+        "voicing": "Drop 2",
+        "role": "changes"
+      },
+      {
+        "pad": 11,
+        "root": "E",
+        "quality": "maj7",
+        "octave": -1,
+        "spread": 1,
+        "inversion": 1,
+        "voicing": "Rootless B",
+        "role": "extra"
+      },
+      {
+        "pad": 12,
+        "root": "F",
+        "quality": "7",
+        "octave": -1,
+        "spread": 0,
+        "inversion": 0,
+        "voicing": "Quartal",
+        "role": "changes"
+      },
+      {
+        "pad": 13,
+        "root": "Gb",
+        "quality": "7",
+        "octave": 0,
+        "spread": 0,
+        "inversion": 0,
+        "voicing": "Shell",
+        "role": "extra"
+      },
+      {
+        "pad": 14,
+        "root": "G",
+        "quality": "m7b5",
+        "octave": 0,
+        "spread": 0,
+        "inversion": 0,
+        "voicing": "Drop 2",
+        "role": "extra"
+      },
+      {
+        "pad": 15,
+        "root": "Ab",
+        "quality": "7",
+        "octave": -1,
+        "spread": 1,
+        "inversion": 0,
+        "voicing": "Upper Struct",
+        "role": "changes"
+      },
+      {
+        "pad": 16,
+        "root": "A",
+        "quality": "7",
+        "octave": -1,
+        "spread": 1,
+        "inversion": 1,
+        "voicing": "Drop 2",
+        "role": "extra"
+      },
+      {
+        "pad": 17,
+        "root": "Bb",
+        "quality": "m7",
+        "octave": -1,
+        "spread": 1,
+        "inversion": 1,
+        "voicing": "Rootless B",
+        "role": "changes"
+      },
+      {
+        "pad": 18,
+        "root": "B",
+        "quality": "7",
+        "octave": -2,
+        "spread": 1,
+        "inversion": 3,
+        "voicing": "Rootless A",
+        "role": "changes"
+      },
+      {
+        "pad": 19,
+        "root": "C",
+        "quality": "m7b5",
+        "octave": -1,
+        "spread": 0,
+        "inversion": 3,
+        "voicing": "Drop 3",
+        "role": "extra"
+      },
+      {
+        "pad": 20,
+        "root": "Db",
+        "quality": "7",
+        "octave": -2,
+        "spread": 1,
+        "inversion": 1,
+        "voicing": "Rootless A",
+        "role": "extra"
+      },
+      {
+        "pad": 21,
+        "root": "D",
+        "quality": "dim7",
+        "octave": -2,
+        "spread": 1,
+        "inversion": 3,
+        "voicing": "Rootless B",
+        "role": "extra"
+      },
+      {
+        "pad": 22,
+        "root": "Eb",
+        "quality": "m9",
+        "octave": -1,
+        "spread": 0,
+        "inversion": 0,
+        "voicing": "Drop 2",
+        "role": "changes"
+      },
+      {
+        "pad": 23,
+        "root": "E",
+        "quality": "maj7",
+        "octave": -1,
+        "spread": 0,
+        "inversion": 0,
+        "voicing": "Shell",
+        "role": "extra"
+      },
+      {
+        "pad": 24,
+        "root": "F",
+        "quality": "m7b5",
+        "octave": -2,
+        "spread": 1,
+        "inversion": 3,
+        "voicing": "Drop 2",
+        "role": "extra"
+      },
+      {
+        "pad": 25,
+        "root": "Gb",
+        "quality": "7",
+        "octave": -1,
+        "spread": 0,
+        "inversion": 0,
+        "voicing": "Drop 2",
+        "role": "extra"
+      },
+      {
+        "pad": 26,
+        "root": "G",
+        "quality": "m7b5",
+        "octave": -1,
+        "spread": 0,
+        "inversion": 0,
+        "voicing": "Drop 3",
+        "role": "extra"
+      }
+    ]
+  },
+  {
+    "name": "GIRL IPANEMA",
+    "key": "F major",
+    "changes": [
+      0,
+      0,
+      2,
+      2,
+      14,
+      1,
+      0,
+      1,
+      0,
+      0,
+      2,
+      2,
+      14,
+      1,
+      0,
+      0,
+      13,
+      6,
+      13,
+      6,
+      25,
+      9,
+      14,
+      10,
+      4,
+      9,
+      14,
+      7,
+      0
+    ],
+    "pads": [
+      {
+        "pad": 0,
+        "root": "F",
+        "quality": "maj7",
+        "octave": 1,
+        "spread": 0,
+        "inversion": 0,
+        "voicing": "Drop 3",
+        "role": "changes"
+      },
+      {
+        "pad": 1,
+        "root": "Gb",
+        "quality": "7",
+        "octave": 0,
+        "spread": 1,
+        "inversion": 0,
+        "voicing": "Upper Struct",
+        "role": "changes"
+      },
+      {
+        "pad": 2,
+        "root": "G",
+        "quality": "9",
+        "octave": 0,
+        "spread": 1,
+        "inversion": 0,
+        "voicing": "Upper Struct",
+        "role": "changes"
+      },
+      {
+        "pad": 3,
+        "root": "Ab",
+        "quality": "7",
+        "octave": 0,
+        "spread": 1,
+        "inversion": 1,
+        "voicing": "Drop 2",
+        "role": "extra"
+      },
+      {
+        "pad": 4,
+        "root": "A",
+        "quality": "m7",
+        "octave": 0,
+        "spread": 0,
+        "inversion": 3,
+        "voicing": "Drop 3",
+        "role": "changes"
+      },
+      {
+        "pad": 5,
+        "root": "Bb",
+        "quality": "maj9",
+        "octave": 0,
+        "spread": 0,
+        "inversion": 1,
+        "voicing": "Drop 3",
+        "role": "extra"
+      },
+      {
+        "pad": 6,
+        "root": "B",
+        "quality": "7",
+        "octave": -1,
+        "spread": 1,
+        "inversion": 3,
+        "voicing": "Rootless B",
+        "role": "changes"
+      },
+      {
+        "pad": 7,
+        "root": "C",
+        "quality": "7",
+        "octave": -1,
+        "spread": 1,
+        "inversion": 3,
+        "voicing": "Rootless B",
+        "role": "changes"
+      },
+      {
+        "pad": 8,
+        "root": "Db",
+        "quality": "maj7",
+        "octave": -1,
+        "spread": 1,
+        "inversion": 1,
+        "voicing": "Rootless A",
+        "role": "extra"
+      },
+      {
+        "pad": 9,
+        "root": "D",
+        "quality": "7",
+        "octave": 0,
+        "spread": 0,
+        "inversion": 0,
+        "voicing": "Rootless B",
+        "role": "changes"
+      },
+      {
+        "pad": 10,
+        "root": "Eb",
+        "quality": "7",
+        "octave": -1,
+        "spread": 1,
+        "inversion": 1,
+        "voicing": "Rootless B",
+        "role": "changes"
+      },
+      {
+        "pad": 11,
+        "root": "E",
+        "quality": "dim7",
+        "octave": -1,
+        "spread": 1,
+        "inversion": 3,
+        "voicing": "Rootless B",
+        "role": "extra"
+      },
+      {
+        "pad": 12,
+        "root": "F",
+        "quality": "maj7",
+        "octave": 0,
+        "spread": 0,
+        "inversion": 0,
+        "voicing": "Shell",
+        "role": "extra"
+      },
+      {
+        "pad": 13,
+        "root": "Gb",
+        "quality": "maj7",
+        "octave": 0,
+        "spread": 0,
+        "inversion": 0,
+        "voicing": "Drop 3",
+        "role": "changes"
+      },
+      {
+        "pad": 14,
+        "root": "G",
+        "quality": "m7",
+        "octave": -1,
+        "spread": 1,
+        "inversion": 0,
+        "voicing": "Rootless A",
+        "role": "changes"
+      },
+      {
+        "pad": 15,
+        "root": "Ab",
+        "quality": "7",
+        "octave": -2,
+        "spread": 1,
+        "inversion": 0,
+        "voicing": "Quartal",
+        "role": "extra"
+      },
+      {
+        "pad": 16,
+        "root": "A",
+        "quality": "m7",
+        "octave": -1,
+        "spread": 1,
+        "inversion": 1,
+        "voicing": "Drop 2",
+        "role": "extra"
+      },
+      {
+        "pad": 17,
+        "root": "Bb",
+        "quality": "maj9",
+        "octave": -1,
+        "spread": 0,
+        "inversion": 1,
+        "voicing": "Drop 3",
+        "role": "extra"
+      },
+      {
+        "pad": 18,
+        "root": "B",
+        "quality": "7",
+        "octave": -2,
+        "spread": 1,
+        "inversion": 3,
+        "voicing": "Rootless A",
+        "role": "extra"
+      },
+      {
+        "pad": 19,
+        "root": "C",
+        "quality": "7",
+        "octave": -2,
+        "spread": 1,
+        "inversion": 3,
+        "voicing": "Rootless B",
+        "role": "extra"
+      },
+      {
+        "pad": 20,
+        "root": "Db",
+        "quality": "maj7",
+        "octave": -1,
+        "spread": 1,
+        "inversion": 0,
+        "voicing": "Shell",
+        "role": "extra"
+      },
+      {
+        "pad": 21,
+        "root": "D",
+        "quality": "7",
+        "octave": -2,
+        "spread": 0,
+        "inversion": 0,
+        "voicing": "Quartal",
+        "role": "extra"
+      },
+      {
+        "pad": 22,
+        "root": "Eb",
+        "quality": "7",
+        "octave": -2,
+        "spread": 1,
+        "inversion": 3,
+        "voicing": "Drop 2",
+        "role": "extra"
+      },
+      {
+        "pad": 23,
+        "root": "E",
+        "quality": "dim7",
+        "octave": -2,
+        "spread": 1,
+        "inversion": 3,
+        "voicing": "Drop 3",
+        "role": "extra"
+      },
+      {
+        "pad": 24,
+        "root": "F",
+        "quality": "maj7",
+        "octave": -2,
+        "spread": 1,
+        "inversion": 0,
+        "voicing": "Rootless A",
+        "role": "extra"
+      },
+      {
+        "pad": 25,
+        "root": "Gb",
+        "quality": "m7",
+        "octave": -1,
+        "spread": 0,
+        "inversion": 0,
+        "voicing": "Drop 3",
+        "role": "changes"
+      },
+      {
+        "pad": 26,
+        "root": "G",
+        "quality": "9",
+        "octave": -2,
+        "spread": 1,
+        "inversion": 1,
+        "voicing": "Rootless B",
+        "role": "extra"
+      }
+    ]
+  },
+  {
+    "name": "GIANT STEPS",
+    "key": "B major",
+    "changes": [
+      6,
+      9,
+      2,
+      5,
+      10,
+      4,
+      9,
+      2,
+      5,
+      10,
+      1,
+      6,
+      0,
+      5,
+      10,
+      4,
+      9,
+      2,
+      8,
+      1,
+      6,
+      0,
+      5,
+      10,
+      8,
+      1,
+      6
+    ],
+    "pads": [
+      {
+        "pad": 0,
+        "root": "F",
+        "quality": "m7",
+        "octave": 1,
+        "spread": 0,
+        "inversion": 0,
+        "voicing": "Drop 2",
+        "role": "changes"
+      },
+      {
+        "pad": 1,
+        "root": "Gb",
+        "quality": "7",
+        "octave": 0,
+        "spread": 1,
+        "inversion": 1,
+        "voicing": "Upper Struct",
+        "role": "changes"
+      },
+      {
+        "pad": 2,
+        "root": "G",
+        "quality": "maj7",
+        "octave": 0,
+        "spread": 0,
+        "inversion": 3,
+        "voicing": "Drop 3",
+        "role": "changes"
+      },
+      {
+        "pad": 3,
+        "root": "Ab",
+        "quality": "m7b5",
+        "octave": 0,
+        "spread": 1,
+        "inversion": 1,
+        "voicing": "Drop 2",
+        "role": "extra"
+      },
+      {
+        "pad": 4,
+        "root": "A",
+        "quality": "m7",
+        "octave": 0,
+        "spread": 0,
+        "inversion": 3,
+        "voicing": "Drop 3",
+        "role": "changes"
+      },
+      {
+        "pad": 5,
+        "root": "Bb",
+        "quality": "7",
+        "octave": -1,
+        "spread": 1,
+        "inversion": 4,
+        "voicing": "Upper Struct",
+        "role": "changes"
+      },
+      {
+        "pad": 6,
+        "root": "B",
+        "quality": "maj7",
+        "octave": -1,
+        "spread": 1,
+        "inversion": 3,
+        "voicing": "Close",
+        "role": "changes"
+      },
+      {
+        "pad": 7,
+        "root": "C",
+        "quality": "maj7",
+        "octave": 0,
+        "spread": 0,
+        "inversion": 3,
+        "voicing": "Drop 3",
+        "role": "extra"
+      },
+      {
+        "pad": 8,
+        "root": "Db",
+        "quality": "m7",
+        "octave": -1,
+        "spread": 1,
+        "inversion": 3,
+        "voicing": "Rootless B",
+        "role": "changes"
+      },
+      {
+        "pad": 9,
+        "root": "D",
+        "quality": "7",
+        "octave": -1,
+        "spread": 0,
+        "inversion": 0,
+        "voicing": "Quartal",
+        "role": "changes"
+      },
+      {
+        "pad": 10,
+        "root": "Eb",
+        "quality": "maj7",
+        "octave": 0,
+        "spread": 0,
+        "inversion": 1,
+        "voicing": "Drop 2",
+        "role": "changes"
+      },
+      {
+        "pad": 11,
+        "root": "E",
+        "quality": "maj9",
+        "octave": -1,
+        "spread": 1,
+        "inversion": 0,
+        "voicing": "Rootless A",
+        "role": "extra"
+      },
+      {
+        "pad": 12,
+        "root": "F",
+        "quality": "m7",
+        "octave": -1,
+        "spread": 1,
+        "inversion": 3,
+        "voicing": "Rootless B",
+        "role": "extra"
+      },
+      {
+        "pad": 13,
+        "root": "Gb",
+        "quality": "7",
+        "octave": 0,
+        "spread": 0,
+        "inversion": 0,
+        "voicing": "Shell",
+        "role": "extra"
+      },
+      {
+        "pad": 14,
+        "root": "G",
+        "quality": "maj7",
+        "octave": -1,
+        "spread": 1,
+        "inversion": 1,
+        "voicing": "Drop 2",
+        "role": "extra"
+      },
+      {
+        "pad": 15,
+        "root": "Ab",
+        "quality": "m7b5",
+        "octave": -1,
+        "spread": 1,
+        "inversion": 1,
+        "voicing": "Drop 2",
+        "role": "extra"
+      },
+      {
+        "pad": 16,
+        "root": "A",
+        "quality": "m7",
+        "octave": -1,
+        "spread": 0,
+        "inversion": 3,
+        "voicing": "Drop 3",
+        "role": "extra"
+      },
+      {
+        "pad": 17,
+        "root": "Bb",
+        "quality": "7",
+        "octave": -2,
+        "spread": 1,
+        "inversion": 3,
+        "voicing": "Rootless A",
+        "role": "extra"
+      },
+      {
+        "pad": 18,
+        "root": "B",
+        "quality": "maj7",
+        "octave": -2,
+        "spread": 1,
+        "inversion": 3,
+        "voicing": "Rootless B",
+        "role": "extra"
+      },
+      {
+        "pad": 19,
+        "root": "C",
+        "quality": "maj7",
+        "octave": -1,
+        "spread": 1,
+        "inversion": 0,
+        "voicing": "Shell",
+        "role": "extra"
+      },
+      {
+        "pad": 20,
+        "root": "Db",
+        "quality": "m7",
+        "octave": -2,
+        "spread": 0,
+        "inversion": 4,
+        "voicing": "Quartal",
+        "role": "extra"
+      },
+      {
+        "pad": 21,
+        "root": "D",
+        "quality": "7",
+        "octave": -2,
+        "spread": 1,
+        "inversion": 3,
+        "voicing": "Drop 2",
+        "role": "extra"
+      },
+      {
+        "pad": 22,
+        "root": "Eb",
+        "quality": "maj7",
+        "octave": -2,
+        "spread": 1,
+        "inversion": 3,
+        "voicing": "Drop 3",
+        "role": "extra"
+      },
+      {
+        "pad": 23,
+        "root": "E",
+        "quality": "maj9",
+        "octave": -2,
+        "spread": 1,
+        "inversion": 0,
+        "voicing": "Rootless A",
+        "role": "extra"
+      },
+      {
+        "pad": 24,
+        "root": "F",
+        "quality": "m7",
+        "octave": -2,
+        "spread": 1,
+        "inversion": 3,
+        "voicing": "Rootless B",
+        "role": "extra"
+      },
+      {
+        "pad": 25,
+        "root": "Gb",
+        "quality": "7",
+        "octave": -1,
+        "spread": 0,
+        "inversion": 0,
+        "voicing": "Shell",
+        "role": "extra"
+      },
+      {
+        "pad": 26,
+        "root": "G",
+        "quality": "maj7",
+        "octave": -2,
+        "spread": 1,
+        "inversion": 1,
+        "voicing": "Drop 2",
+        "role": "extra"
+      }
+    ]
+  }
+]
